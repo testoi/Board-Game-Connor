@@ -1,6 +1,11 @@
-public class GameManager {
+import java.util.Scanner;
+
+public class GameManager{
   
-  public static void main(string[] args) {
-    
-  }
+  private GameBoard board;
+  private Scanner scan;
+
+    public static void main(string[] args) {
+
+    }
 }
