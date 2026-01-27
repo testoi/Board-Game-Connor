@@ -16,9 +16,11 @@ public class GameManager{
         System.out.println("enter a valid number next time.");
       }
       else if (userInput == 1) {
+          /* temp patch so code compiles
           if (board.digCell(i, j)){
             System.out.println("Game Over You Isha'd");
           }
+          */
       }
       else if (userInput == 2) {
           board.markCell(i, j);

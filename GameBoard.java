@@ -11,15 +11,14 @@ public class GameBoard{
         minesLeft = 0;
         grid = new Tile[height][width];
         //TODO FIGURE OUT HOW TO CREATE & ASSIGN TILES TO GRID
-        /*alida notes: for loop for x and y fill grid with tile objects then randomly place mines
-        in your grid maker thingie
-        u need a for loop
+
         for (int i = 0; i < h; i++){
-        for (int j = 0; j < w; j++){
-        grid[i][j] = new Tile(i,j);
-        }
+            for (int j = 0; j < w; j++){
+                grid[i][j] = new Tile(i,j);
+            }
         }
         
+        /* 
         inside tile class
         tile creator will have math.random
         mine
@@ -34,7 +33,18 @@ public class GameBoard{
 
     }
     //Method for clicking a cell
-    public boolean digCell(int i, int j){
+    public void digCell(int i, int j){
+        if (!(grid[i][j].getTileRevealedState())){
+            if (grid[i][j].getTileState()){
+                
+            }
+
+        }
+
+    }
+    
+    
+    /*public boolean digCell(int i, int j){
         if (!(grid[i][j].getTileRevealedState())){
             if (grid[i][j].getTileState()){
                 return true;
@@ -47,6 +57,8 @@ public class GameBoard{
             return false;
         }
     }
+
+    */
     // Method for placing a flag
     public void markCell(int i, int j){
 
