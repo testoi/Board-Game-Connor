@@ -3,12 +3,24 @@ public class Tile{
     private int yPos;
     private boolean hasMine;
     private boolean isFlagged;
+    private boolean isRevealed;
+
 
     public Tile(int x, int y){
-
+        xPos = x;
+        yPos = y;
     }
 
-    public String getTileState() {
-        return ""; 
+    public boolean getTileState() {
+        return hasMine; 
     }
+
+    public boolean getTileRevealedState() {
+        return isRevealed; 
+    }
+
+    public void setTileRevealedState() {
+        isRevealed = true; 
+    }
+
 }
